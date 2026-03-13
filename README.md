@@ -1,6 +1,6 @@
 <div align="center">
 
-# Fikret Bartu YURDACAN
+### Hi there, I'm Bartu
 
 **Biostatistician | Data Scientist | R Developer**
 
