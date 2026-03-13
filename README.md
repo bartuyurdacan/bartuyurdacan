@@ -78,3 +78,4 @@
 [![Email](https://img.shields.io/badge/Email-fbartuyurdacan@trakya.edu.tr-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:fbartuyurdacan@trakya.edu.tr)
 
 </div>
+
